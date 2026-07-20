@@ -18,3 +18,6 @@ Catatan:
 - Jika browser meng-cache `running.txt`, fetch menggunakan query string `_=` dengan timestamp mencegah cache.
 - Untuk memperlambat atau mempercepat scroll, edit `scrollMs` di `script.js`.
 - Untuk memperbesar tampilan, ubah `--pixel-size` di `styles.css`.
+
+Contoh penggunaan:
+- mqttx sub -t topic --file-write runningtext.txt untuk mensimulasikan koneksi ke mqtt dan menampilkan pada running text. mqtt dapat dipublish dari mikrotik atau terminal atau mqtt client lainnya.
